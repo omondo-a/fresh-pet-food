@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>50 組低蛋白鮮食食譜 · 三種肉版 · 7天批煮</title>
+<style>
+  :root { --bg:#F8FAFB; --card:#FFFFFF; --border:#E2E8F0; --text:#2D3748; --muted:#718096; --accent:#5B9FD4; --accent-dark:#3A7BB0; --success:#48BB78; --tag-meat:#FFF3E0; --tag-meat-text:#7C4A00; --tag-suba:#E8F5E9; --tag-suba-text:#2E7D32; --tag-subb:#F1F8E9; --tag-subb-text:#33691E; --tag-starch:#F3E5F5; --tag-starch-text:#6A1B9A; --tag-veg:#E1F5FE; --tag-veg-text:#01579B; --tag-oil:#FFF8E1; --tag-oil-text:#F57F17; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; padding: 1.5rem; }
+  header { max-width: 1400px; margin: 0 auto 1.5rem; background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%); color: white; padding: 1.5rem 2rem; border-radius: 12px; box-shadow: 0 4px 12px rgba(91,159,212,0.3); }
+  header h1 { font-size: 1.5rem; margin-bottom: 0.25rem; }
+  header p { opacity: 0.9; font-size: 0.9rem; }
+  .rules { max-width: 1400px; margin: 0 auto 1.5rem; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.5rem; font-size: 0.85rem; color: var(--muted); }
+  .rules strong { color: var(--text); }
+  .rules ul { padding-left: 1.5rem; margin-top: 0.5rem; }
+  .rules li { margin: 0.2rem 0; }
+  .grid { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(400px, 1fr)); gap: 1rem; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.25rem; box-shadow: 0 1px 3px rgba(0,0,0,0.04); }
+  .card-head { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.6rem; padding-bottom: 0.6rem; border-bottom: 1px solid var(--border); }
+  .card-num { display: inline-block; background: var(--accent); color: white; font-weight: 700; padding: 0.15rem 0.6rem; border-radius: 6px; font-size: 0.8rem; margin-right: 0.5rem; }
+  .card-title { font-size: 0.95rem; font-weight: 600; margin-top: 0.15rem; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  th, td { padding: 0.3rem 0.4rem; text-align: left; }
+  th { color: var(--muted); font-weight: 500; border-bottom: 1px solid var(--border); font-size: 0.75rem; }
+  td:nth-child(2), td:nth-child(3), td:nth-child(4), th:nth-child(2), th:nth-child(3), th:nth-child(4) { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.tot td { border-top: 2px solid var(--text); font-weight: 700; padding-top: 0.5rem; }
+  .tag { display: inline-block; padding: 0.05rem 0.4rem; border-radius: 4px; font-size: 0.7rem; margin-right: 0.3rem; }
+  .tag-meat { background: var(--tag-meat); color: var(--tag-meat-text); }
+  .tag-suba { background: var(--tag-suba); color: var(--tag-suba-text); }
+  .tag-subb { background: var(--tag-subb); color: var(--tag-subb-text); }
+  .tag-starch { background: var(--tag-starch); color: var(--tag-starch-text); }
+  .tag-veg { background: var(--tag-veg); color: var(--tag-veg-text); }
+  .tag-oil { background: var(--tag-oil); color: var(--tag-oil-text); }
+  .stats { display: flex; gap: 0.75rem; margin-top: 0.6rem; padding-top: 0.6rem; border-top: 1px solid var(--border); }
+  .stat { flex: 1; text-align: center; background: var(--bg); border-radius: 8px; padding: 0.4rem 0.2rem; }
+  .stat-val { font-size: 1rem; font-weight: 700; color: var(--accent-dark); }
+  .stat-lab { font-size: 0.7rem; color: var(--muted); margin-top: 0.15rem; }
+  .ok { color: var(--success); }
+  @media print { body { padding: 0.5rem; } header, .card { break-inside: avoid; } .grid { grid-template-columns: repeat(2, 1fr); gap: 0.5rem; } }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🐾 50 組三種肉低蛋白鮮食輪替（7天批煮）</h1>
+  <p>每日目標 140 kcal · 蛋白質 ≤ 7.8g · 每天三種肉（主 21.4g + 副A 10g + 副B 5g，總 36.4g）</p>
+</header>
+
+<div class="rules">
+  <strong>設計規則</strong>
+  <ul>
+    <li>主肉 <b>21.4g/日</b>（150g 一包分 7 天）</li>
+    <li>副蛋白 A <b>10g/日</b>（一週 70g）— 可選：雞清腿肉 / 雞胸肉 / 鯛魚片 / 全聯豬絞肉 / <b>鮭魚</b> / <b>牛五花肉片</b> / <b>去骨牛小排</b> / <b>豬梅花肉</b> / <b>虱目魚肚</b>，從市售整塊肉分裝成 10g 冰塊冷凍</li>
+    <li>副蛋白 B <b>5g/日</b>（蒸鮮嫩系列，加香氣、加變化）— 每包 20-30g 開封後冷藏 3 天內用完，剩餘切 5g 冷凍</li>
+    <li>3 組高蛋白主肉（R12 鮪+雞、R29 鮮牛、R4 鮮牛+絞肉）採 5g+5g 特例（總肉 31.4g）以壓蛋白</li>
+    <li>油量分級（依總脂肪）：
+      <ul style="margin-top:0.3rem">
+        <li>一般 → <b>雞油 1.5g</b></li>
+        <li>愛密斯高脂系列（鮮鴨/鹿/羊/鵪鶉） → <b>雞油 1g</b></li>
+        <li>愛密特中脂系列（鮮牛/羊/鮭+雞） → <b>雞油 1-1.2g</b></li>
+        <li>含全聯豬絞肉 → <b>雞油 0.5g</b>（豬絞肉本身脂肪充足）</li>
+      </ul>
+    </li>
+    <li>副B「蒸鮮嫩」品項 → 每包 20-30g，一次用 5g，開封 3 天內未用完的切成 5g/塊冷凍</li>
+    <li>本 50 組食譜熱量 138-150 kcal，蛋白 7.30-7.79g，全部落在安全區間（&lt;7.8g 上限）</li>
+  </ul>
+</div>
+
+<div class="grid">
+
+<!-- R1 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R1</span><span class="card-title">愛密特鮮雞 · 鯛魚 · 豬心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮雞</td><td>21.4</td><td>26.0</td><td>3.81</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-豬心</td><td>5</td><td>8.2</td><td>0.95</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>15</td><td>27.5</td><td>0.47</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>10</td><td>11.5</td><td>0.19</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>102.9</td><td>141.7</td><td>7.77</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">141.7</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.77</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">102.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R2 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R2</span><span class="card-title">愛密特鮮雞 · 鯛魚 · 鯖魚</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮雞</td><td>21.4</td><td>26.0</td><td>3.81</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-炙燒鯖魚</td><td>5</td><td>27.6</td><td>1.03</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>10</td><td>18.3</td><td>0.31</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>92.9</td><td>146.2</td><td>7.61</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">146.2</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.61</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">92.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R3 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R3</span><span class="card-title">愛密特鮮牛 · 鯛魚 · 鴨心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮牛</td><td>21.4</td><td>31.6</td><td>3.77</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-鴨心</td><td>5</td><td>10.5</td><td>1.03</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>15</td><td>27.5</td><td>0.47</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1</td><td>8.9</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>97.4</td><td>139.4</td><td>7.72</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">139.4</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.72</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">97.4</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R4 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R4</span><span class="card-title">愛密特鮮牛 · 豬絞肉 · 豬心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮牛</td><td>21.4</td><td>31.6</td><td>3.77</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>全聯豬絞肉</td><td>10</td><td>20.5</td><td>1.87</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-豬心</td><td>5</td><td>8.2</td><td>0.95</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>15</td><td>27.5</td><td>0.47</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>0.5</td><td>4.5</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>96.9</td><td>142.2</td><td>7.69</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">142.2</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.69</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">96.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R5 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R5</span><span class="card-title">愛密特鮮羊 · 雞清腿 · 豬心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮羊</td><td>21.4</td><td>30.2</td><td>3.83</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>雞清腿肉</td><td>10</td><td>14.3</td><td>1.85</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-豬心</td><td>5</td><td>8.2</td><td>0.95</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>15</td><td>27.5</td><td>0.47</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.2</td><td>10.7</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>97.6</td><td>140.8</td><td>7.73</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">140.8</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.73</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">97.6</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R6 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R6</span><span class="card-title">愛密特鮮羊 · 鯛魚 · 帆立貝</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮羊</td><td>21.4</td><td>30.2</td><td>3.83</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-帆立貝</td><td>5</td><td>6.1</td><td>1.13</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>10</td><td>18.3</td><td>0.31</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.2</td><td>10.7</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>97.6</td><td>143.5</td><td>7.75</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">143.5</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.75</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">97.6</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R7 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R7</span><span class="card-title">愛密特鮮鴨 · 雞清腿 · 香檳心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮鴨</td><td>21.4</td><td>28.9</td><td>3.68</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>雞清腿肉</td><td>10</td><td>14.3</td><td>1.85</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-美味香檳心</td><td>5</td><td>16.2</td><td>1.25</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>10</td><td>18.3</td><td>0.31</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>92.9</td><td>141.0</td><td>7.73</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">141.0</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.73</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">92.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R8 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R8</span><span class="card-title">愛密特鮮鴨 · 鯛魚 · 綠唇貝</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮鴨</td><td>21.4</td><td>28.9</td><td>3.68</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-紐西蘭綠唇貝</td><td>5</td><td>6.75</td><td>1.34</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>10</td><td>18.3</td><td>0.31</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>92.9</td><td>139.7</td><td>7.69</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">139.7</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.69</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">92.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R9 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R9</span><span class="card-title">愛密特鮮鹿 · 雞清腿 · 香檳心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮鹿</td><td>21.4</td><td>24.0</td><td>3.72</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>雞清腿肉</td><td>10</td><td>14.3</td><td>1.85</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-美味香檳心</td><td>5</td><td>16.2</td><td>1.25</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>5</td><td>9.2</td><td>0.16</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>92.9</td><td>144.2</td><td>7.60</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">144.2</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.60</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">92.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R10 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R10</span><span class="card-title">愛密特鮮鹿 · 豬絞肉 · 鴨心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮鹿</td><td>21.4</td><td>24.0</td><td>3.72</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>全聯豬絞肉</td><td>10</td><td>20.5</td><td>1.87</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-鴨心</td><td>5</td><td>10.5</td><td>1.03</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>15</td><td>27.5</td><td>0.47</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1</td><td>8.9</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>97.4</td><td>141.3</td><td>7.72</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">141.3</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.72</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">97.4</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R11 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R11</span><span class="card-title">愛密特火雞 · 鯛魚 · 豬心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特火雞</td><td>21.4</td><td>25.4</td><td>4.05</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-豬心</td><td>5</td><td>8.2</td><td>0.95</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>10</td><td>18.3</td><td>0.31</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>97.9</td><td>143.5</td><td>7.78</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">143.5</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.78</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">97.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R12 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R12</span><span class="card-title">愛密特鮪+雞 · 鯛魚 · 豬心 <span style="color:#F57F17;font-size:0.75rem">(高P特例5+5)</span></span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮪+雞</td><td>21.4</td><td>30.1</td><td>4.24</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鯛魚片</td><td>5</td><td>5.5</td><td>0.91</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-豬心</td><td>5</td><td>8.2</td><td>0.95</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>15</td><td>27.5</td><td>0.47</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>10</td><td>11.5</td><td>0.19</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>97.9</td><td>140.3</td><td>7.30</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">140.3</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.30</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">97.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R13 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R13</span><span class="card-title">愛密特鮭+雞 · 雞清腿 · 綠唇貝</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮭+雞</td><td>21.4</td><td>28.7</td><td>3.62</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>雞清腿肉</td><td>10</td><td>14.3</td><td>1.85</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-紐西蘭綠唇貝</td><td>5</td><td>6.75</td><td>1.34</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>10</td><td>18.3</td><td>0.31</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.2</td><td>10.7</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>92.6</td><td>140.2</td><td>7.67</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">140.2</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.67</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">92.6</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R14 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R14</span><span class="card-title">愛密特鮭+雞 · 鯛魚 · 鯖魚</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮭+雞</td><td>21.4</td><td>28.7</td><td>3.62</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-炙燒鯖魚</td><td>5</td><td>27.6</td><td>1.03</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>15</td><td>27.5</td><td>0.47</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.2</td><td>10.7</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>92.6</td><td>149.6</td><td>7.48</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">149.6</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.48</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">92.6</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R15 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R15</span><span class="card-title">愛密特旗+雞 · 豬絞肉 · 香檳心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特旗+雞</td><td>21.4</td><td>28.5</td><td>3.21</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>全聯豬絞肉</td><td>10</td><td>20.5</td><td>1.87</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-美味香檳心</td><td>5</td><td>16.2</td><td>1.25</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>15</td><td>27.5</td><td>0.47</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>0.5</td><td>4.5</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>96.9</td><td>147.1</td><td>7.44</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">147.1</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.44</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">96.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R16 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R16</span><span class="card-title">愛密特旗+雞 · 鯛魚 · 牛肚</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特旗+雞</td><td>21.4</td><td>28.5</td><td>3.21</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-牛肚</td><td>5</td><td>7.0</td><td>1.55</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>15</td><td>27.5</td><td>0.47</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>10</td><td>11.5</td><td>0.19</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1</td><td>8.9</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>102.4</td><td>138.5</td><td>7.78</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">138.5</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.78</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">102.4</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R17 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R17</span><span class="card-title">愛密特鮮豚 · 鯛魚 · 豬肺</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮豚</td><td>21.4</td><td>27.3</td><td>3.94</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>15</td><td>27.5</td><td>0.47</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>10</td><td>11.5</td><td>0.19</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>102.9</td><td>139.0</td><td>7.63</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">139.0</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.63</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">102.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R18 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R18</span><span class="card-title">愛密特鮮豚 · 雞清腿 · 豬心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮豚</td><td>21.4</td><td>27.3</td><td>3.94</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>雞清腿肉</td><td>10</td><td>14.3</td><td>1.85</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-豬心</td><td>5</td><td>8.2</td><td>0.95</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>10</td><td>18.3</td><td>0.31</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>97.9</td><td>148.7</td><td>7.63</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">148.7</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.63</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">97.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R19 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R19</span><span class="card-title">愛密斯鮮雞 · 鯛魚 · 鴨心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鮮雞</td><td>21.4</td><td>27.5</td><td>4.02</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-鴨心</td><td>5</td><td>10.5</td><td>1.03</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>10</td><td>18.3</td><td>0.31</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>92.9</td><td>142.1</td><td>7.72</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">142.1</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.72</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">92.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R20 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R20</span><span class="card-title">愛密斯鮮雞 · 豬絞肉 · 豬肺</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鮮雞</td><td>21.4</td><td>27.5</td><td>4.02</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>全聯豬絞肉</td><td>10</td><td>20.5</td><td>1.87</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>15</td><td>27.5</td><td>0.47</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>10</td><td>11.5</td><td>0.19</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>0.5</td><td>4.5</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>101.9</td><td>139.8</td><td>7.76</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">139.8</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.76</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">101.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R21 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R21</span><span class="card-title">愛密斯鮮鴨 · 鯛魚 · 香檳心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鮮鴨</td><td>21.4</td><td>36.4</td><td>3.70</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-美味香檳心</td><td>5</td><td>16.2</td><td>1.25</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>10</td><td>18.3</td><td>0.31</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1</td><td>8.9</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>92.4</td><td>140.7</td><td>7.72</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">140.7</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.72</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">92.4</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R22 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R22</span><span class="card-title">愛密斯鮮鴨 · 雞清腿 · 綠唇貝</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鮮鴨</td><td>21.4</td><td>36.4</td><td>3.70</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>雞清腿肉</td><td>10</td><td>14.3</td><td>1.85</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-紐西蘭綠唇貝</td><td>5</td><td>6.75</td><td>1.34</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>5</td><td>9.2</td><td>0.16</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1</td><td>8.9</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>92.4</td><td>142.7</td><td>7.70</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">142.7</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.70</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">92.4</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R23 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R23</span><span class="card-title">愛密斯鮮豚 · 鯛魚 · 豬心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鮮豚</td><td>21.4</td><td>28.6</td><td>4.07</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-豬心</td><td>5</td><td>8.2</td><td>0.95</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>10</td><td>18.3</td><td>0.31</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>92.9</td><td>140.9</td><td>7.70</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">140.9</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.70</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">92.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R24 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R24</span><span class="card-title">愛密斯鮮豚 · 雞清腿 · 豬肺</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鮮豚</td><td>21.4</td><td>28.6</td><td>4.07</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>雞清腿肉</td><td>10</td><td>14.3</td><td>1.85</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>15</td><td>27.5</td><td>0.47</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>10</td><td>11.5</td><td>0.19</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>102.9</td><td>143.6</td><td>7.79</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">143.6</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.79</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">102.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R25 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R25</span><span class="card-title">愛密斯鮮鹿 · 雞清腿 · 香檳心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鮮鹿</td><td>21.4</td><td>35.3</td><td>3.60</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>雞清腿肉</td><td>10</td><td>14.3</td><td>1.85</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-美味香檳心</td><td>5</td><td>16.2</td><td>1.25</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>10</td><td>18.3</td><td>0.31</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1</td><td>8.9</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>92.4</td><td>142.9</td><td>7.65</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">142.9</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.65</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">92.4</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R26 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R26</span><span class="card-title">愛密斯鮮鹿 · 豬絞肉 · 鯖魚</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鮮鹿</td><td>21.4</td><td>35.3</td><td>3.60</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>全聯豬絞肉</td><td>10</td><td>20.5</td><td>1.87</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-炙燒鯖魚</td><td>5</td><td>27.6</td><td>1.03</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>15</td><td>27.5</td><td>0.47</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>5</td><td>17.3</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>0.5</td><td>4.5</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>91.9</td><td>148.1</td><td>7.61</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">148.1</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.61</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">91.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R27 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R27</span><span class="card-title">愛密斯鮮羊 · 鯛魚 · 鴨心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鮮羊</td><td>21.4</td><td>33.4</td><td>3.90</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-鴨心</td><td>5</td><td>10.5</td><td>1.03</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>10</td><td>18.3</td><td>0.31</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1</td><td>8.9</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>92.4</td><td>143.5</td><td>7.60</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">143.5</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.60</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">92.4</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R28 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R28</span><span class="card-title">愛密斯鮮羊 · 雞清腿 · 豬肺</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鮮羊</td><td>21.4</td><td>33.4</td><td>3.90</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>雞清腿肉</td><td>10</td><td>14.3</td><td>1.85</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>10</td><td>18.3</td><td>0.31</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1</td><td>8.9</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>102.4</td><td>146.3</td><td>7.38</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">146.3</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.38</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">102.4</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R29 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R29</span><span class="card-title">愛密斯鮮牛 · 鯛魚 · 豬心 <span style="color:#F57F17;font-size:0.75rem">(高P特例5+5)</span></span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鮮牛</td><td>21.4</td><td>25.0</td><td>4.17</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鯛魚片</td><td>5</td><td>5.5</td><td>0.91</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-豬心</td><td>5</td><td>8.2</td><td>0.95</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>20</td><td>36.6</td><td>0.62</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>10</td><td>11.5</td><td>0.19</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1</td><td>8.9</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>102.4</td><td>139.8</td><td>7.38</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">139.8</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.38</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">102.4</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R30 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R30</span><span class="card-title">愛密斯鵪鶉 · 雞清腿 · 鴨心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鵪鶉</td><td>21.4</td><td>30.6</td><td>3.64</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>雞清腿肉</td><td>10</td><td>14.3</td><td>1.85</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-鴨心</td><td>5</td><td>10.5</td><td>1.03</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>15</td><td>27.5</td><td>0.47</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1</td><td>8.9</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>97.4</td><td>141.7</td><td>7.62</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">141.7</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.62</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">97.4</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R31 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R31</span><span class="card-title">愛密特鮮雞 · 鮭魚 · 豬心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮雞</td><td>21.4</td><td>26.0</td><td>3.81</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鮭魚</td><td>10</td><td>13.9</td><td>1.72</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-豬心</td><td>5</td><td>8.2</td><td>0.95</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>5</td><td>9.2</td><td>0.16</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>10</td><td>11.5</td><td>0.19</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>97.9</td><td>143.6</td><td>7.48</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">143.6</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.48</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">97.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R32 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R32</span><span class="card-title">愛密特鮮雞 · 去骨牛小排 · 鯖魚</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮雞</td><td>21.4</td><td>26.0</td><td>3.81</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>去骨牛小排</td><td>10</td><td>29.0</td><td>1.71</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-炙燒鯖魚</td><td>5</td><td>27.6</td><td>1.03</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>5</td><td>9.2</td><td>0.16</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>87.9</td><td>155.1</td><td>7.35</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">155.1</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.35</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">87.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R33 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R33</span><span class="card-title">愛密特鮮雞 · 豬梅花 · 綠唇貝</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮雞</td><td>21.4</td><td>26.0</td><td>3.81</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>豬梅花肉</td><td>10</td><td>34.1</td><td>1.52</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-紐西蘭綠唇貝</td><td>5</td><td>6.8</td><td>1.34</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>5</td><td>9.2</td><td>0.16</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>87.9</td><td>139.4</td><td>7.47</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">139.4</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.47</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">87.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R34 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R34</span><span class="card-title">愛密特鮮雞 · 虱目魚肚 · 香檳心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮雞</td><td>21.4</td><td>26.0</td><td>3.81</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>虱目魚肚</td><td>10</td><td>34.2</td><td>1.74</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-美味香檳心</td><td>5</td><td>16.2</td><td>1.25</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>5</td><td>9.2</td><td>0.16</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>87.9</td><td>148.7</td><td>7.60</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">148.7</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.60</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">87.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R35 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R35</span><span class="card-title">愛密特鮮牛 · 鮭魚 · 鴨心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮牛</td><td>21.4</td><td>31.6</td><td>3.77</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鮭魚</td><td>10</td><td>13.9</td><td>1.72</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-鴨心</td><td>5</td><td>10.5</td><td>1.03</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>5</td><td>9.2</td><td>0.16</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1</td><td>8.9</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>92.4</td><td>141.3</td><td>7.33</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">141.3</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.33</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">92.4</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R36 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R36</span><span class="card-title">愛密特鮮牛 · 豬梅花 · 火雞胗</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮牛</td><td>21.4</td><td>31.6</td><td>3.77</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>豬梅花肉</td><td>10</td><td>34.1</td><td>1.52</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>咬咬火雞胗</td><td>5</td><td>5.1</td><td>1.22</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>5</td><td>9.2</td><td>0.16</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>10</td><td>11.5</td><td>0.19</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1</td><td>8.9</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>92.4</td><td>144.5</td><td>7.40</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">144.5</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.40</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">92.4</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R37 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R37</span><span class="card-title">愛密特鮮牛 · 虱目魚肚 · 豬心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮牛</td><td>21.4</td><td>31.6</td><td>3.77</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>虱目魚肚</td><td>10</td><td>34.2</td><td>1.74</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-豬心</td><td>5</td><td>8.2</td><td>0.95</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>5</td><td>9.2</td><td>0.16</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1</td><td>8.9</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>87.4</td><td>142.0</td><td>7.26</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">142.0</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.26</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">87.4</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R38 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R38</span><span class="card-title">愛密特鮮鴨 · 鮭魚 · 豬心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮鴨</td><td>21.4</td><td>28.9</td><td>3.68</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鮭魚</td><td>10</td><td>13.9</td><td>1.72</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-豬心</td><td>5</td><td>8.2</td><td>0.95</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>10</td><td>18.3</td><td>0.31</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>15</td><td>17.3</td><td>0.29</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>102.9</td><td>144.1</td><td>7.49</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">144.1</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.49</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">102.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R39 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R39</span><span class="card-title">愛密特鮮鴨 · 去骨牛小排 · 香檳心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮鴨</td><td>21.4</td><td>28.9</td><td>3.68</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>去骨牛小排</td><td>10</td><td>29.0</td><td>1.71</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-美味香檳心</td><td>5</td><td>16.2</td><td>1.25</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>5</td><td>9.2</td><td>0.16</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>87.9</td><td>146.6</td><td>7.44</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">146.6</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.44</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">87.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R40 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R40</span><span class="card-title">愛密特鮮鹿 · 鮭魚 · 火雞胗</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮鹿</td><td>21.4</td><td>24.0</td><td>3.72</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鮭魚</td><td>10</td><td>13.9</td><td>1.72</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>咬咬火雞胗</td><td>5</td><td>5.1</td><td>1.22</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>10</td><td>18.3</td><td>0.31</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>97.9</td><td>141.9</td><td>7.62</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">141.9</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.62</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">97.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R41 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R41</span><span class="card-title">愛密特鮮鹿 · 牛五花肉片 · 綠唇貝</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮鹿</td><td>21.4</td><td>24.0</td><td>3.72</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>牛五花肉片</td><td>10</td><td>43.0</td><td>1.57</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-紐西蘭綠唇貝</td><td>5</td><td>6.8</td><td>1.34</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>5</td><td>9.2</td><td>0.16</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>87.9</td><td>146.3</td><td>7.43</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">146.3</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.43</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">87.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R42 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R42</span><span class="card-title">愛密特鮮鹿 · 豬梅花 · 鴨心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮮鹿</td><td>21.4</td><td>24.0</td><td>3.72</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>豬梅花肉</td><td>10</td><td>34.1</td><td>1.52</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-鴨心</td><td>5</td><td>10.5</td><td>1.03</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>5</td><td>9.2</td><td>0.16</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>87.9</td><td>141.1</td><td>7.07</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">141.1</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.07</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">87.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R43 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R43</span><span class="card-title">愛密特鮪+雞 · 牛五花肉片 · 豬心 <span style="color:#F57F17;font-size:0.75rem">(高P特例5+5)</span></span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密特鮪+雞</td><td>21.4</td><td>30.1</td><td>4.24</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>牛五花肉片</td><td>5</td><td>21.5</td><td>0.79</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-豬心</td><td>5</td><td>8.2</td><td>0.95</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>10</td><td>18.3</td><td>0.31</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>10</td><td>11.5</td><td>0.19</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>92.9</td><td>147.1</td><td>7.02</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">147.1</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.02</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">92.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R44 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R44</span><span class="card-title">愛密斯鮮雞 · 虱目魚肚 · 豬心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鮮雞</td><td>21.4</td><td>27.5</td><td>4.02</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>虱目魚肚</td><td>10</td><td>34.2</td><td>1.74</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-豬心</td><td>5</td><td>8.2</td><td>0.95</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>5</td><td>9.2</td><td>0.16</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>87.9</td><td>142.4</td><td>7.51</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">142.4</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.51</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">87.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R45 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R45</span><span class="card-title">愛密斯鮮鴨 · 鮭魚 · 綠唇貝</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鮮鴨</td><td>21.4</td><td>36.4</td><td>3.70</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>鮭魚</td><td>10</td><td>13.9</td><td>1.72</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-紐西蘭綠唇貝</td><td>5</td><td>6.8</td><td>1.34</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>5</td><td>9.2</td><td>0.16</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1</td><td>8.9</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>92.4</td><td>142.4</td><td>7.57</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">142.4</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.57</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">92.4</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R46 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R46</span><span class="card-title">愛密斯鮮鴨 · 豬梅花 · 香檳心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鮮鴨</td><td>21.4</td><td>36.4</td><td>3.70</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>豬梅花肉</td><td>10</td><td>34.1</td><td>1.52</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-美味香檳心</td><td>5</td><td>16.2</td><td>1.25</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>5</td><td>9.2</td><td>0.16</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>5</td><td>17.3</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>10</td><td>11.5</td><td>0.19</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1</td><td>8.9</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>87.4</td><td>143.2</td><td>7.36</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">143.2</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.36</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">87.4</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R47 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R47</span><span class="card-title">愛密斯鮮豚 · 虱目魚肚 · 火雞胗</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鮮豚</td><td>21.4</td><td>28.6</td><td>4.07</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>虱目魚肚</td><td>10</td><td>34.2</td><td>1.74</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>咬咬火雞胗</td><td>5</td><td>5.1</td><td>1.22</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>5</td><td>9.2</td><td>0.16</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>87.9</td><td>151.9</td><td>7.74</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">151.9</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.74</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">87.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R48 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R48</span><span class="card-title">愛密斯鮮豚 · 牛五花肉片 · 豬心</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鮮豚</td><td>21.4</td><td>28.6</td><td>4.07</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>牛五花肉片</td><td>10</td><td>43.0</td><td>1.57</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-豬心</td><td>5</td><td>8.2</td><td>0.95</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>10</td><td>18.3</td><td>0.31</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>5</td><td>17.3</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1.5</td><td>13.4</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>87.9</td><td>144.2</td><td>7.54</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">144.2</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.54</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">87.9</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R49 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R49</span><span class="card-title">愛密斯鮮鹿 · 豬梅花 · 鯖魚</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鮮鹿</td><td>21.4</td><td>35.3</td><td>3.60</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>豬梅花肉</td><td>10</td><td>34.1</td><td>1.52</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-炙燒鯖魚</td><td>5</td><td>27.6</td><td>1.03</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>5</td><td>9.2</td><td>0.16</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>5</td><td>17.3</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>10</td><td>11.5</td><td>0.19</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1</td><td>8.9</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>87.4</td><td>153.5</td><td>7.04</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">153.5</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.04</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">87.4</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+<!-- R50 -->
+<div class="card"><div class="card-head"><div><span class="card-num">R50</span><span class="card-title">愛密斯鮮鹿 · 虱目魚肚 · 綠唇貝</span></div></div><table><thead><tr><th>食材</th><th>重量(g)</th><th>Kcal</th><th>蛋白(g)</th></tr></thead><tbody>
+<tr><td><span class="tag tag-meat">主</span>愛密斯鮮鹿</td><td>21.4</td><td>35.3</td><td>3.60</td></tr>
+<tr><td><span class="tag tag-suba">副A</span>虱目魚肚</td><td>10</td><td>34.2</td><td>1.74</td></tr>
+<tr><td><span class="tag tag-subb">副B</span>蒸鮮嫩-紐西蘭綠唇貝</td><td>5</td><td>6.8</td><td>1.34</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>白飯</td><td>5</td><td>9.2</td><td>0.16</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>真粒米 1/50</td><td>10</td><td>34.5</td><td>0.01</td></tr>
+<tr><td><span class="tag tag-starch">澱</span>甘藷(紅肉)</td><td>5</td><td>5.8</td><td>0.10</td></tr>
+<tr><td><span class="tag tag-veg">蔬</span>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td></tr>
+<tr><td><span class="tag tag-oil">油</span>雞油</td><td>1</td><td>8.9</td><td>0</td></tr>
+<tr class="tot"><td>合計</td><td>87.4</td><td>144.3</td><td>7.48</td></tr>
+</tbody></table><div class="stats"><div class="stat"><div class="stat-val">144.3</div><div class="stat-lab">熱量 kcal</div></div><div class="stat"><div class="stat-val ok">7.48</div><div class="stat-lab">蛋白 g</div></div><div class="stat"><div class="stat-val">87.4</div><div class="stat-lab">總重量 g</div></div></div></div>
+
+</div>
+
+<script>
+// 自動計算並在每張卡片的 副A 下方插入 7.5g 蛋白版本的建議
+(function() {
+  const densities = {
+    '鯛魚片': 0.182,
+    '雞胸肉': 0.229,
+    '雞清腿肉': 0.185,
+    '全聯豬絞肉': 0.187,
+    '鮭魚': 0.172,
+    '牛五花肉片': 0.157,
+    '去骨牛小排': 0.171,
+    '豬梅花肉': 0.152,
+    '虱目魚肚': 0.174
+  };
+
+  document.querySelectorAll('.card').forEach(function(card) {
+    // 找 副A row
+    const rows = card.querySelectorAll('tbody tr');
+    let subARow = null;
+    for (let i = 0; i < rows.length; i++) {
+      if (rows[i].querySelector('.tag-suba')) {
+        subARow = rows[i];
+        break;
+      }
+    }
+    if (!subARow) return;
+
+    // 取得 副A 資訊
+    const nameCell = subARow.querySelector('td:first-child');
+    const weightCell = subARow.querySelector('td:nth-child(2)');
+    if (!nameCell || !weightCell) return;
+
+    const subAName = nameCell.textContent.replace(/^副A/, '').trim();
+    const subAWeight = parseFloat(weightCell.textContent);
+
+    // 從 stats 取得目前 P
+    const pStat = card.querySelector('.stat-val.ok');
+    if (!pStat) return;
+    const currentP = parseFloat(pStat.textContent);
+
+    // 密度查找
+    const density = densities[subAName] || 0.185;
+
+    let noteHTML, bgColor, textColor;
+
+    if (subAWeight === 5) {
+      // 5+5 特例（高P主肉）
+      noteHTML = '▸ <b>高P特例</b>：副A 已縮至 5g、總肉 31.4g、P ≈ ' + currentP.toFixed(2) + 'g';
+      bgColor = '#E3F2FD';
+      textColor = '#1565C0';
+    } else if (currentP <= 7.5) {
+      // 已達標
+      noteHTML = '✓ <b>已達 7.5g P 目標</b>：副A 維持 10g、總肉 36.4g（免調整）';
+      bgColor = '#E8F5E9';
+      textColor = '#2E7D32';
+    } else {
+      // 計算減量
+      const overshoot = currentP - 7.5;
+      let reduction = Math.ceil((overshoot / density) * 2) / 2;
+      if (reduction < 0.5) reduction = 0.5;
+      const newSubA = 10 - reduction;
+      const newTotalMeat = 21.4 + newSubA + 5;
+      const newP = currentP - reduction * density;
+
+      // 由總肉量決定底色（總肉已顯示，不另寫「少幾克」）
+      if (newTotalMeat < 34.5) {
+        bgColor = '#FFEBEE';
+        textColor = '#C62828';
+      } else if (newTotalMeat < 35) {
+        bgColor = '#FFF3E0';
+        textColor = '#EF6C00';
+      } else {
+        bgColor = '#FFF8E1';
+        textColor = '#E65100';
+      }
+
+      noteHTML = '▸ <b>7.5g P 版</b>：副A → <b>' + newSubA + 'g</b>（總肉 ' + newTotalMeat.toFixed(1) + 'g、P ≈ ' + newP.toFixed(2) + 'g）';
+    }
+
+    // 插入 note row
+    const note = document.createElement('tr');
+    note.innerHTML = '<td colspan="4" style="background:' + bgColor + ';color:' + textColor + ';font-size:0.72rem;padding:0.3rem 0.4rem;border-bottom:none;font-style:italic;text-align:center">' + noteHTML + '</td>';
+    // 覆蓋 td:nth-child 的 text-align:right
+    note.querySelector('td').style.textAlign = 'center';
+    subARow.parentNode.insertBefore(note, subARow.nextSibling);
+  });
+})();
+
+// 在 副B 下方顯示：不用 副B 時 副A 可加到多少 g
+(function() {
+  const densities = {
+    '鯛魚片': 0.182, '雞胸肉': 0.229, '雞清腿肉': 0.185,
+    '全聯豬絞肉': 0.187, '鮭魚(帶皮)': 0.204,
+    '牛絞肉(15%脂)': 0.186, '豬梅花肉': 0.180, '虱目魚肚': 0.170
+  };
+
+  document.querySelectorAll('.card').forEach(function(card) {
+    const rows = card.querySelectorAll('tbody tr');
+    let subARow = null, subBRow = null;
+    for (let i = 0; i < rows.length; i++) {
+      if (rows[i].querySelector('.tag-suba') && !subARow) subARow = rows[i];
+      if (rows[i].querySelector('.tag-subb') && !subBRow) subBRow = rows[i];
+    }
+    if (!subARow || !subBRow) return;
+
+    const subAName = subARow.querySelector('td:first-child').textContent.replace(/^副A/, '').trim();
+    const subAWeight = parseFloat(subARow.querySelector('td:nth-child(2)').textContent);
+    const subARowP = parseFloat(subARow.querySelector('td:nth-child(4)').textContent);
+    const subBRowP = parseFloat(subBRow.querySelector('td:nth-child(4)').textContent);
+
+    const pStat = card.querySelector('.stat-val.ok');
+    if (!pStat) return;
+    const currentP = parseFloat(pStat.textContent);
+
+    const density = densities[subAName] || 0.185;
+    // 目前 P 扣掉 副A 和 副B 的貢獻 = 主肉+蔬菜+澱粉+油
+    const basePWithoutSubs = currentP - subARowP - subBRowP;
+
+    // 計算某 P 上限下 副A 最大值（1g 為單位、無條件捨去，不再以 5g 為單位）
+    function computeMax(pLimit) {
+      const maxG = (pLimit - basePWithoutSubs) / density;
+      return Math.floor(maxG);
+    }
+
+    const max78 = computeMax(7.8);
+    const max75 = computeMax(7.5);
+
+    let noteHTML, bgColor, textColor;
+
+    if (subAWeight === 5) {
+      // 特例
+      noteHTML = '▸ <b>高P特例</b>：主肉蛋白已高，不建議移除 副B';
+      bgColor = '#E3F2FD';
+      textColor = '#1565C0';
+    } else {
+      const meat78 = 21.4 + max78;
+      const p78 = basePWithoutSubs + max78 * density;
+      const meat75 = 21.4 + max75;
+      const p75 = basePWithoutSubs + max75 * density;
+
+      // 7.8g 版 訊息
+      let msg78;
+      if (max78 < 1) {
+        msg78 = '▸ <b>不用 副B</b>：<span style="color:#C62828">不可行（副A &lt;1g）</span>';
+      } else if (meat78 >= 35) {
+        msg78 = '▸ <b>不用 副B</b>：副A 可加到 <b>' + max78 + 'g</b>（總肉 ' + meat78.toFixed(1) + 'g、P ≈ ' + p78.toFixed(2) + 'g）';
+      } else {
+        msg78 = '▸ <b>不用 副B</b>：<span style="color:#C62828">副A 最多 <b>' + max78 + 'g</b>（總肉 ' + meat78.toFixed(1) + 'g、P ≈ ' + p78.toFixed(2) + 'g）</span>';
+      }
+
+      // 7.5g 版 訊息
+      let msg75;
+      if (max75 < 1) {
+        msg75 = '（<span style="color:#C62828">7.5g P 版：不可行</span>）';
+      } else if (max75 === max78 && meat75 >= 35) {
+        msg75 = '（7.5g P 版：同樣 <b>' + max75 + 'g</b> ✓）';
+      } else if (meat75 >= 35) {
+        msg75 = '（7.5g P 版：副A <b>' + max75 + 'g</b>、總肉 ' + meat75.toFixed(1) + 'g、P ≈ ' + p75.toFixed(2) + 'g）';
+      } else {
+        msg75 = '（<span style="color:#C62828">7.5g P 版：副A 最多 <b>' + max75 + 'g</b>、總肉 ' + meat75.toFixed(1) + 'g、P ≈ ' + p75.toFixed(2) + 'g</span>）';
+      }
+
+      noteHTML = msg78 + msg75;
+
+      // 顏色
+      if (max78 < 1 || meat78 < 35) {
+        bgColor = '#FFEBEE';
+        textColor = '#C62828';
+      } else if (max75 < 1 || meat75 < 35) {
+        bgColor = '#FFF3E0';
+        textColor = '#E65100';
+      } else {
+        bgColor = '#F3E5F5';
+        textColor = '#4A148C';
+      }
+    }
+
+    const note = document.createElement('tr');
+    note.innerHTML = '<td colspan="4" style="background:' + bgColor + ';color:' + textColor + ';font-size:0.72rem;padding:0.3rem 0.4rem;border-bottom:none;font-style:italic;text-align:center">' + noteHTML + '</td>';
+    note.querySelector('td').style.textAlign = 'center';
+    subBRow.parentNode.insertBefore(note, subBRow.nextSibling);
+  });
+})();
+
+// 第三段：計算每組脂肪含量，並在蛋白 g 和總重量 g 之間插入「脂肪 g」stat
+(function() {
+  const fatDensities = {
+    // 主肉（愛密特/愛密斯 系列）
+    '愛密特鮮雞': 0.067, '愛密特鮮牛': 0.091, '愛密特鮮羊': 0.089,
+    '愛密特鮮鴨': 0.082, '愛密特鮮鹿': 0.058, '愛密特火雞': 0.054,
+    '愛密特鮪+雞': 0.063, '愛密特鮭+雞': 0.086, '愛密特旗+雞': 0.092,
+    '愛密特鮮豚': 0.069, '愛密斯鮮雞': 0.074, '愛密斯鮮鴨': 0.122,
+    '愛密斯鮮豚': 0.076, '愛密斯鮮鹿': 0.118, '愛密斯鮮羊': 0.106,
+    '愛密斯鮮牛': 0.042, '愛密斯鵪鶉': 0.097,
+    // 副A
+    '鯛魚片': 0.036, '雞胸肉': 0.019, '雞清腿肉': 0.071, '全聯豬絞肉': 0.146,
+    '鮭魚': 0.078, '牛五花肉片': 0.403, '去骨牛小排': 0.24,
+    '豬梅花肉': 0.306, '虱目魚肚': 0.296,
+    // 副B（蒸鮮嫩系列）
+    '蒸鮮嫩-鴨心': 0.142, '蒸鮮嫩-豬心': 0.109, '蒸鮮嫩-雞心': 0.266,
+    '蒸鮮嫩-美味香檳心': 0.279, '咬咬火雞胗': 0.004,
+    '蒸鮮嫩-炙燒鯖魚': 0.563, '蒸鮮嫩-紐西蘭綠唇貝': 0.033,
+    '蒸鮮嫩-豬肺': 0.043, '蒸鮮嫩-牛肚': 0.036, '蒸鮮嫩-帆立貝': 0.015,
+    // 澱粉、蔬菜、油
+    '白飯': 0.003, '真粒米 1/50': 0.011,
+    '甘藷(紅肉)': 0.002, '南瓜': 0.002, '馬鈴薯': 0.003,
+    '蔬菜磚 x2': 0.002, '雞油': 0.998
+  };
+
+  document.querySelectorAll('.card').forEach(function(card) {
+    const rows = card.querySelectorAll('tbody tr');
+    let totalFat = 0;
+    rows.forEach(function(row) {
+      // 跳過合計列與插入的 note 列（colspan）
+      if (row.classList.contains('tot')) return;
+      if (row.querySelector('td[colspan]')) return;
+
+      const cells = row.querySelectorAll('td');
+      if (cells.length < 2) return;
+
+      const name = cells[0].textContent.replace(/^(主|副A|副B|澱|蔬|油)/, '').trim();
+      const weight = parseFloat(cells[1].textContent);
+      if (isNaN(weight)) return;
+
+      const density = fatDensities[name] || 0;
+      totalFat += weight * density;
+    });
+
+    // 在 總重量 g 之前插入 脂肪 g
+    const statsDiv = card.querySelector('.stats');
+    if (!statsDiv) return;
+    const stats = statsDiv.querySelectorAll('.stat');
+    if (stats.length < 3) return;
+    const weightStat = stats[stats.length - 1];
+
+    const fatStat = document.createElement('div');
+    fatStat.className = 'stat';
+    fatStat.innerHTML = '<div class="stat-val">' + totalFat.toFixed(2) + '</div><div class="stat-lab">脂肪 g</div>';
+    statsDiv.insertBefore(fatStat, weightStat);
+  });
+})();
+</script>
+
+</body>
+</html>

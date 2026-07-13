@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>鮮食食譜說明書</title>
+<style>
+  :root {
+    --bg:#F8FAFB; --card:#FFFFFF; --border:#E2E8F0;
+    --text:#2D3748; --muted:#718096;
+    --accent:#5B9FD4; --accent-dark:#3A7BB0;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.5; padding:1.5rem; }
+  header { max-width:1400px; margin:0 auto 1rem; background:linear-gradient(135deg,var(--accent),var(--accent-dark)); color:white; padding:1.2rem 1.8rem; border-radius:12px; }
+  header h1 { font-size:1.4rem; margin-bottom:0.2rem; }
+  header p { opacity:0.92; font-size:0.85rem; }
+  .intro { max-width:1400px; margin:0 auto 1rem; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:0.9rem 1.4rem; font-size:0.84rem; color:var(--text); }
+  .intro b { color:var(--accent-dark); }
+  .intro ul { padding-left:1.3rem; margin:0.3rem 0; }
+  .intro li { margin:0.2rem 0; color:var(--muted); }
+  .intro li b { color:var(--text); }
+  .intro table { width:100%; border-collapse:collapse; font-size:0.8rem; }
+  .intro th { background:#FFF1E0; color:#B35A00; font-weight:600; border-bottom:2px solid #FB8C00; padding:0.3rem 0.4rem; text-align:left; font-size:0.72rem; }
+  .intro td { padding:0.28rem 0.4rem; border-bottom:1px solid #F0F0F0; }
+  .grid { max-width:1400px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fill,minmax(420px,1fr)); gap:1rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:0.9rem 1.1rem; box-shadow:0 1px 3px rgba(0,0,0,0.04); }
+  .card h3 { font-size:1.05rem; color:var(--accent-dark); border-bottom:2px solid var(--accent); padding-bottom:0.3rem; margin-bottom:0.35rem; }
+  .pack { font-size:0.76rem; color:var(--muted); background:#F7FAFC; padding:0.3rem 0.5rem; border-radius:6px; border-left:3px solid var(--accent); margin-bottom:0.5rem; }
+  table { width:100%; border-collapse:collapse; font-size:0.8rem; margin:0.2rem 0 0.4rem; }
+  th { background:#F0F7FC; color:var(--accent-dark); font-weight:600; border-bottom:2px solid var(--accent); padding:0.28rem 0.4rem; text-align:left; font-size:0.72rem; }
+  td { padding:0.24rem 0.4rem; text-align:left; border-bottom:1px solid #F2F2F2; }
+  td:not(:first-child), th:not(:first-child) { text-align:right; font-variant-numeric:tabular-nums; }
+  tr.tot td { border-top:2px solid var(--text); font-weight:700; padding-top:0.4rem; background:#FFF8E1; }
+  h4 { font-size:0.8rem; color:var(--text); margin:0.5rem 0 0.15rem; }
+  .swap { font-size:0.82rem; line-height:1.7; color:var(--text); }
+  .note { font-size:0.73rem; color:#1565C0; margin-top:0.4rem; padding:0.3rem 0.5rem; background:#E3F2FD; border-left:3px solid #5B9FD4; border-radius:4px; }
+  .note.beef { color:#7B3F00; background:#FBEEE0; border-left-color:#C0703A; }
+  .note.subb { color:#33691E; background:#EEF6E8; border-left-color:#7CB342; }
+  @media print { body{padding:0.5rem;} header,.card{break-inside:avoid;} .grid{grid-template-columns:repeat(2,1fr);gap:0.5rem;} }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🐾 鮮食食譜說明書</h1>
+  <p>每碗目標：熱量 ≥140 kcal · 蛋白 約 7-7.5g（低一點沒關係）· 脂肪 約 5g · 總肉量 35-36g</p>
+</header>
+
+<div class="intro">
+  <ul>
+    <li>每張卡＝一種主肉的<b>完整一日食譜</b>。數字＝<b>重量(g)｜熱量｜蛋白｜脂肪</b>，「合計」就是這碗總營養。</li>
+    <li><b>常態吃法＝主肉＋副A（不放副B）</b>。副B 只是多一個選項；想加就放 5g、副A 少放一點（各卡「不用副B」有寫副A 可加到幾克）。</li>
+    <li><b>副A 可用</b>：鯛魚 / 雞清腿 / 鮭魚 / 全聯豬絞肉 / 精選牛絞肉。想吃肥牛香 → <b>牛小排 或 牛前胸肉</b>，用瘦主肉（鮮雞/鮮鹿/鮮豚）＋不放副B＋不加油、放 11g（脂肪≈5、蛋白≈6.3，卡片有標🥩）。牛五花(40%脂) 跳過。</li>
+    <li>主肉分裝：一包 150g 分 <b>7 天</b>（21.4g/天）；高蛋白肉（火雞/鮪+雞/愛密斯鮮牛）分 <b>10 天</b>（15g/天）。</li>
+    <li>澱粉固定：白飯 5 ＋ 真粒米 15（生重，煮熟約 2 倍）＋ 地瓜黃肉 20。雞油 低脂主肉 1g / 中脂 0.5g / 高脂 0g，熱量不足優先加肉。</li>
+    <li>🩺 之前軟便/油便<b>未確診胰臟炎</b>，脂肪不用太嚴（約 5g）；日後若確診再壓 4g 內。</li>
+  </ul>
+</div>
+
+<div class="intro" style="border-left:4px solid #FB8C00;">
+  <b>🔹 想讓副B 有份量又多樣時：不放副A、把單一副B 放大</b>
+  <table style="margin-top:0.4rem;">
+    <thead><tr><th>副B 類型</th><th>可放到</th><th>總肉</th><th>說明</th></tr></thead>
+    <tbody>
+      <tr><td><b>豬肺 / 牛肺</b>（低脂低蛋白）</td><td><b>15g</b></td><td>約 36g</td><td>份量足，味道淡</td></tr>
+      <tr><td><b>豬心 / 鴨心</b>（中等）</td><td><b>13–15g</b></td><td>34–36g</td><td>有肉味、份量夠</td></tr>
+      <tr><td><b>骰子牛 / 鴨胸 / 胗類 / 貝類</b>（香氣型）</td><td><b>8–10g</b></td><td>30–31g</td><td>最香，蛋白高量受限</td></tr>
+      <tr><td><b>雞心 / 香檳心</b>（高脂香氣）</td><td><b>6–8g</b></td><td>28–29g</td><td>很香，脂肪高量受限</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="grid">
+
+<!-- 1 愛密特鮮雞 -->
+<div class="card">
+  <h3>愛密特鮮雞</h3>
+  <div class="pack">一包 150g 分 7 天 = 每天主肉 21.4g · 主肉低脂（6.7%）</div>
+  <table>
+    <thead><tr><th>食材</th><th>重量g</th><th>熱量</th><th>蛋白</th><th>脂肪</th></tr></thead>
+    <tbody>
+      <tr><td>主 愛密特鮮雞</td><td>21.4</td><td>26.0</td><td>3.81</td><td>1.43</td></tr>
+      <tr><td>副A 雞清腿肉</td><td>10</td><td>14.3</td><td>1.85</td><td>0.71</td></tr>
+      <tr><td>副B 蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td><td>0.22</td></tr>
+      <tr><td>白飯</td><td>5</td><td>9.2</td><td>0.16</td><td>0.02</td></tr>
+      <tr><td>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td><td>0.17</td></tr>
+      <tr><td>地瓜(黃肉)</td><td>20</td><td>21.4</td><td>0.22</td><td>0.04</td></tr>
+      <tr><td>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td><td>0.06</td></tr>
+      <tr><td>雞油</td><td>1</td><td>8.9</td><td>0</td><td>1.00</td></tr>
+      <tr class="tot"><td>合計</td><td>107.4</td><td>145.4</td><td>7.26</td><td>3.65</td></tr>
+    </tbody>
+  </table>
+  <h4>副A 可換（10g，擇一）</h4>
+  <div class="swap">鯛魚片 · 雞清腿肉 · 鮭魚 · 全聯豬絞肉 · 精選牛絞肉</div>
+  <h4>副B 可換（5g，擇一）</h4>
+  <div class="swap">豬肺 · 牛肺 · 豬心 · 鴨心</div>
+  <div class="note">🔸 不用副B：副A 加到 <b>15g</b>（總肉 36.4g）</div>
+  <div class="note beef">🥩 肥牛日：副A 改牛小排或牛前胸肉 11g、不放副B、不加油（脂肪≈5、蛋白≈6.4）</div>
+</div>
+
+<!-- 2 愛密特鮮牛 -->
+<div class="card">
+  <h3>愛密特鮮牛</h3>
+  <div class="pack">一包 150g 分 7 天 = 每天主肉 21.4g · 主肉中脂（9.1%）</div>
+  <table>
+    <thead><tr><th>食材</th><th>重量g</th><th>熱量</th><th>蛋白</th><th>脂肪</th></tr></thead>
+    <tbody>
+      <tr><td>主 愛密特鮮牛</td><td>21.4</td><td>31.6</td><td>3.77</td><td>1.95</td></tr>
+      <tr><td>副A 鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td><td>0.36</td></tr>
+      <tr><td>副B 蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td><td>0.22</td></tr>
+      <tr><td>白飯</td><td>5</td><td>9.2</td><td>0.16</td><td>0.02</td></tr>
+      <tr><td>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td><td>0.17</td></tr>
+      <tr><td>地瓜(黃肉)</td><td>20</td><td>21.4</td><td>0.22</td><td>0.04</td></tr>
+      <tr><td>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td><td>0.06</td></tr>
+      <tr><td>雞油</td><td>0.5</td><td>4.5</td><td>0</td><td>0.50</td></tr>
+      <tr class="tot"><td>合計</td><td>106.9</td><td>143.3</td><td>7.19</td><td>3.32</td></tr>
+    </tbody>
+  </table>
+  <h4>副A 可換（10g，擇一）</h4>
+  <div class="swap">鯛魚片 · 雞清腿肉 · 鮭魚 · 全聯豬絞肉 · 精選牛絞肉</div>
+  <h4>副B 可換（5g，擇一）</h4>
+  <div class="swap">豬肺 · 牛肺 · 豬心 · 鴨心 · 帆立貝</div>
+  <div class="note">🔸 不用副B：副A 加到 <b>16g</b>（總肉 37.4g）</div>
+</div>
+
+<!-- 3 愛密特鮮羊 -->
+<div class="card">
+  <h3>愛密特鮮羊</h3>
+  <div class="pack">一包 150g 分 7 天 = 每天主肉 21.4g · 主肉中脂（8.9%）</div>
+  <table>
+    <thead><tr><th>食材</th><th>重量g</th><th>熱量</th><th>蛋白</th><th>脂肪</th></tr></thead>
+    <tbody>
+      <tr><td>主 愛密特鮮羊</td><td>21.4</td><td>30.2</td><td>3.83</td><td>1.90</td></tr>
+      <tr><td>副A 鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td><td>0.36</td></tr>
+      <tr><td>副B 蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td><td>0.22</td></tr>
+      <tr><td>白飯</td><td>5</td><td>9.2</td><td>0.16</td><td>0.02</td></tr>
+      <tr><td>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td><td>0.17</td></tr>
+      <tr><td>地瓜(黃肉)</td><td>20</td><td>21.4</td><td>0.22</td><td>0.04</td></tr>
+      <tr><td>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td><td>0.06</td></tr>
+      <tr><td>雞油</td><td>0.5</td><td>4.5</td><td>0</td><td>0.50</td></tr>
+      <tr class="tot"><td>合計</td><td>106.9</td><td>141.9</td><td>7.25</td><td>3.27</td></tr>
+    </tbody>
+  </table>
+  <h4>副A 可換（10g，擇一）</h4>
+  <div class="swap">鯛魚片 · 雞清腿肉 · 鮭魚 · 全聯豬絞肉 · 精選牛絞肉</div>
+  <h4>副B 可換（5g，擇一）</h4>
+  <div class="swap">豬肺 · 牛肺 · 豬心 · 鴨心</div>
+  <div class="note">🔸 不用副B：副A 加到 <b>16g</b>（總肉 37.4g）</div>
+</div>
+
+<!-- 4 愛密特鮮鴨 -->
+<div class="card">
+  <h3>愛密特鮮鴨</h3>
+  <div class="pack">一包 150g 分 7 天 = 每天主肉 21.4g · 主肉中脂（8.2%）</div>
+  <table>
+    <thead><tr><th>食材</th><th>重量g</th><th>熱量</th><th>蛋白</th><th>脂肪</th></tr></thead>
+    <tbody>
+      <tr><td>主 愛密特鮮鴨</td><td>21.4</td><td>28.9</td><td>3.68</td><td>1.75</td></tr>
+      <tr><td>副A 雞清腿肉</td><td>10</td><td>14.3</td><td>1.85</td><td>0.71</td></tr>
+      <tr><td>副B 蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td><td>0.22</td></tr>
+      <tr><td>白飯</td><td>5</td><td>9.2</td><td>0.16</td><td>0.02</td></tr>
+      <tr><td>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td><td>0.17</td></tr>
+      <tr><td>地瓜(黃肉)</td><td>20</td><td>21.4</td><td>0.22</td><td>0.04</td></tr>
+      <tr><td>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td><td>0.06</td></tr>
+      <tr><td>雞油</td><td>0.5</td><td>4.5</td><td>0</td><td>0.50</td></tr>
+      <tr class="tot"><td>合計</td><td>106.9</td><td>143.9</td><td>7.13</td><td>3.47</td></tr>
+    </tbody>
+  </table>
+  <h4>副A 可換（10g，擇一）</h4>
+  <div class="swap">鯛魚片 · 雞清腿肉 · 鮭魚 · 全聯豬絞肉 · 精選牛絞肉</div>
+  <h4>副B 可換（5g，擇一）</h4>
+  <div class="swap">豬肺 · 牛肺 · 豬心 · 鴨心 · 帆立貝 · 雞心 · 火雞胗</div>
+  <div class="note">🔸 不用副B：副A 加到 <b>16g</b>（總肉 37.4g）</div>
+</div>
+
+<!-- 5 愛密特鮮鹿 -->
+<div class="card">
+  <h3>愛密特鮮鹿</h3>
+  <div class="pack">一包 150g 分 7 天 = 每天主肉 21.4g · 主肉低脂（5.8%）</div>
+  <table>
+    <thead><tr><th>食材</th><th>重量g</th><th>熱量</th><th>蛋白</th><th>脂肪</th></tr></thead>
+    <tbody>
+      <tr><td>主 愛密特鮮鹿</td><td>21.4</td><td>24.0</td><td>3.72</td><td>1.24</td></tr>
+      <tr><td>副A 雞清腿肉</td><td>10</td><td>14.3</td><td>1.85</td><td>0.71</td></tr>
+      <tr><td>副B 蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td><td>0.22</td></tr>
+      <tr><td>白飯</td><td>5</td><td>9.2</td><td>0.16</td><td>0.02</td></tr>
+      <tr><td>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td><td>0.17</td></tr>
+      <tr><td>地瓜(黃肉)</td><td>20</td><td>21.4</td><td>0.22</td><td>0.04</td></tr>
+      <tr><td>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td><td>0.06</td></tr>
+      <tr><td>雞油</td><td>1</td><td>8.9</td><td>0</td><td>1.00</td></tr>
+      <tr class="tot"><td>合計</td><td>107.4</td><td>143.4</td><td>7.17</td><td>3.46</td></tr>
+    </tbody>
+  </table>
+  <h4>副A 可換（10g，擇一）</h4>
+  <div class="swap">鯛魚片 · 雞清腿肉 · 鮭魚 · 全聯豬絞肉 · 精選牛絞肉</div>
+  <h4>副B 可換（5g，擇一）</h4>
+  <div class="swap">豬肺 · 牛肺 · 豬心 · 鴨心 · 帆立貝 · 雞心</div>
+  <div class="note">🔸 不用副B：副A 加到 <b>16g</b>（總肉 37.4g）</div>
+  <div class="note beef">🥩 肥牛日（本卡最瘦最適合）：副A 改牛小排或牛前胸肉 12g、不放副B、不加油（脂肪≈5、蛋白≈6.5）</div>
+</div>
+
+<!-- 6 愛密特火雞 -->
+<div class="card">
+  <h3>愛密特火雞</h3>
+  <div class="pack">一包 150g 分 <b>10 天</b> = 每天主肉 15g（蛋白密度高，走 10 天版）</div>
+  <table>
+    <thead><tr><th>食材</th><th>重量g</th><th>熱量</th><th>蛋白</th><th>脂肪</th></tr></thead>
+    <tbody>
+      <tr><td>主 愛密特火雞</td><td>15</td><td>17.8</td><td>2.84</td><td>0.81</td></tr>
+      <tr><td>副A 雞清腿肉</td><td>15</td><td>21.5</td><td>2.78</td><td>1.07</td></tr>
+      <tr><td>副B 蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td><td>0.22</td></tr>
+      <tr><td>白飯</td><td>5</td><td>9.2</td><td>0.16</td><td>0.02</td></tr>
+      <tr><td>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td><td>0.17</td></tr>
+      <tr><td>地瓜(黃肉)</td><td>20</td><td>21.4</td><td>0.22</td><td>0.04</td></tr>
+      <tr><td>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td><td>0.06</td></tr>
+      <tr><td>雞油</td><td>1</td><td>8.9</td><td>0</td><td>1.00</td></tr>
+      <tr class="tot"><td>合計</td><td>106</td><td>144.4</td><td>7.22</td><td>3.39</td></tr>
+    </tbody>
+  </table>
+  <h4>副A 可換（15g，擇一）</h4>
+  <div class="swap">鯛魚片 · 雞清腿肉 · 鮭魚 · 全聯豬絞肉 · 精選牛絞肉</div>
+  <h4>副B 可換（5g，擇一）</h4>
+  <div class="swap">豬肺 · 牛肺 · 豬心 · 鴨心 · 帆立貝</div>
+  <div class="note">🔸 不用副B：副A 加到 <b>21g</b>（總肉 36g）</div>
+</div>
+
+<!-- 7 愛密特鮪+雞 -->
+<div class="card">
+  <h3>愛密特鮪+雞</h3>
+  <div class="pack">一包 150g 分 <b>10 天</b> = 每天主肉 15g（蛋白密度最高，走 10 天版）</div>
+  <table>
+    <thead><tr><th>食材</th><th>重量g</th><th>熱量</th><th>蛋白</th><th>脂肪</th></tr></thead>
+    <tbody>
+      <tr><td>主 愛密特鮪+雞</td><td>15</td><td>21.1</td><td>2.97</td><td>0.95</td></tr>
+      <tr><td>副A 雞清腿肉</td><td>15</td><td>21.5</td><td>2.78</td><td>1.07</td></tr>
+      <tr><td>副B 蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td><td>0.22</td></tr>
+      <tr><td>白飯</td><td>5</td><td>9.2</td><td>0.16</td><td>0.02</td></tr>
+      <tr><td>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td><td>0.17</td></tr>
+      <tr><td>地瓜(黃肉)</td><td>20</td><td>21.4</td><td>0.22</td><td>0.04</td></tr>
+      <tr><td>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td><td>0.06</td></tr>
+      <tr><td>雞油</td><td>1</td><td>8.9</td><td>0</td><td>1.00</td></tr>
+      <tr class="tot"><td>合計</td><td>106</td><td>147.7</td><td>7.35</td><td>3.53</td></tr>
+    </tbody>
+  </table>
+  <h4>副A 可換（15g，擇一）</h4>
+  <div class="swap">鯛魚片 · 雞清腿肉 · 鮭魚 · 全聯豬絞肉 · 精選牛絞肉</div>
+  <h4>副B 可換（5g，擇一）</h4>
+  <div class="swap">豬肺 · 牛肺 · 豬心</div>
+  <div class="note">🔸 不用副B：副A 加到 <b>20g</b>（總肉 35g）</div>
+</div>
+
+<!-- 8 愛密特鮭+雞 -->
+<div class="card">
+  <h3>愛密特鮭+雞</h3>
+  <div class="pack">一包 150g 分 7 天 = 每天主肉 21.4g · 主肉中脂（8.6%，本身含鮭魚）</div>
+  <table>
+    <thead><tr><th>食材</th><th>重量g</th><th>熱量</th><th>蛋白</th><th>脂肪</th></tr></thead>
+    <tbody>
+      <tr><td>主 愛密特鮭+雞</td><td>21.4</td><td>28.7</td><td>3.62</td><td>1.84</td></tr>
+      <tr><td>副A 雞清腿肉</td><td>10</td><td>14.3</td><td>1.85</td><td>0.71</td></tr>
+      <tr><td>副B 蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td><td>0.22</td></tr>
+      <tr><td>白飯</td><td>5</td><td>9.2</td><td>0.16</td><td>0.02</td></tr>
+      <tr><td>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td><td>0.17</td></tr>
+      <tr><td>地瓜(黃肉)</td><td>20</td><td>21.4</td><td>0.22</td><td>0.04</td></tr>
+      <tr><td>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td><td>0.06</td></tr>
+      <tr><td>雞油</td><td>0.5</td><td>4.5</td><td>0</td><td>0.50</td></tr>
+      <tr class="tot"><td>合計</td><td>106.9</td><td>143.7</td><td>7.07</td><td>3.56</td></tr>
+    </tbody>
+  </table>
+  <h4>副A 可換（10g，擇一）</h4>
+  <div class="swap">鯛魚片 · 雞胸肉 · 雞清腿肉 · 全聯豬絞肉 · 精選牛絞肉</div>
+  <h4>副B 可換（5g，擇一）</h4>
+  <div class="swap">豬肺 · 牛肺 · 豬心 · 鴨心 · 帆立貝 · 雞心 · 火雞胗 · 香檳心 · 炙燒二節翅</div>
+  <div class="note">🔸 不用副B：副A 加到 <b>16g</b>（總肉 37.4g）</div>
+</div>
+
+<!-- 9 愛密特旗+雞 -->
+<div class="card">
+  <h3>愛密特旗+雞　⭐副B 選擇最多</h3>
+  <div class="pack">一包 150g 分 7 天 = 每天主肉 21.4g · 主肉蛋白最低（15%），副料空間最大</div>
+  <table>
+    <thead><tr><th>食材</th><th>重量g</th><th>熱量</th><th>蛋白</th><th>脂肪</th></tr></thead>
+    <tbody>
+      <tr><td>主 愛密特旗+雞</td><td>21.4</td><td>28.5</td><td>3.21</td><td>1.97</td></tr>
+      <tr><td>副A 鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td><td>0.36</td></tr>
+      <tr><td>副B 蒸鮮嫩-炙燒骰子牛</td><td>5</td><td>8.4</td><td>1.39</td><td>0.31</td></tr>
+      <tr><td>白飯</td><td>5</td><td>9.2</td><td>0.16</td><td>0.02</td></tr>
+      <tr><td>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td><td>0.17</td></tr>
+      <tr><td>地瓜(黃肉)</td><td>20</td><td>21.4</td><td>0.22</td><td>0.04</td></tr>
+      <tr><td>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td><td>0.06</td></tr>
+      <tr><td>雞油</td><td>0.5</td><td>4.5</td><td>0</td><td>0.50</td></tr>
+      <tr class="tot"><td>合計</td><td>106.9</td><td>144.4</td><td>7.35</td><td>3.43</td></tr>
+    </tbody>
+  </table>
+  <h4>副A 可換（10g，擇一）</h4>
+  <div class="swap">鯛魚片 · 雞胸肉 · 雞清腿肉 · 鮭魚 · 全聯豬絞肉 · 精選牛絞肉</div>
+  <h4>副B 可換（5g，擇一）</h4>
+  <div class="swap">豬肺 · 牛肺 · 豬心 · 鴨心 · 帆立貝 · 雞心 · 火雞胗 · 香檳心 · 炙燒二節翅 · 綠唇貝 · 骰子牛 · 炙燒豬排 · 鴨胸 · 炙燒鯛魚 · 香檳胗 · 牛肚 · 炙燒虱目魚 · 雞胗 · 鴨胗</div>
+  <div class="note">🔸 不用副B：副A 加到 <b>19g</b>（總肉 40.4g）</div>
+</div>
+
+<!-- 10 愛密特鮮豚 -->
+<div class="card">
+  <h3>愛密特鮮豚</h3>
+  <div class="pack">一包 150g 分 7 天 = 每天主肉 21.4g · 主肉中脂（6.9%）</div>
+  <table>
+    <thead><tr><th>食材</th><th>重量g</th><th>熱量</th><th>蛋白</th><th>脂肪</th></tr></thead>
+    <tbody>
+      <tr><td>主 愛密特鮮豚</td><td>21.4</td><td>27.3</td><td>3.94</td><td>1.48</td></tr>
+      <tr><td>副A 鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td><td>0.36</td></tr>
+      <tr><td>副B 蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td><td>0.22</td></tr>
+      <tr><td>白飯</td><td>5</td><td>9.2</td><td>0.16</td><td>0.02</td></tr>
+      <tr><td>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td><td>0.17</td></tr>
+      <tr><td>地瓜(黃肉)</td><td>20</td><td>21.4</td><td>0.22</td><td>0.04</td></tr>
+      <tr><td>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td><td>0.06</td></tr>
+      <tr><td>雞油</td><td>1</td><td>8.9</td><td>0</td><td>1.00</td></tr>
+      <tr class="tot"><td>合計</td><td>107.4</td><td>144.5</td><td>7.36</td><td>3.35</td></tr>
+    </tbody>
+  </table>
+  <h4>副A 可換（10g，擇一）</h4>
+  <div class="swap">鯛魚片 · 雞清腿肉 · 鮭魚 · 全聯豬絞肉 · 精選牛絞肉</div>
+  <h4>副B 可換（5g，擇一）</h4>
+  <div class="swap">豬肺 · 牛肺 · 豬心</div>
+  <div class="note">🔸 不用副B：副A 加到 <b>15g</b>（總肉 36.4g）</div>
+  <div class="note beef">🥩 肥牛日：副A 改牛小排或牛前胸肉 11g、不放副B、不加油（脂肪≈5、蛋白≈6.4）</div>
+</div>
+
+<!-- 11 愛密斯鮮雞 -->
+<div class="card">
+  <h3>愛密斯鮮雞</h3>
+  <div class="pack">一包 150g 分 7 天 = 每天主肉 21.4g · 主肉蛋白高（18.8%）</div>
+  <table>
+    <thead><tr><th>食材</th><th>重量g</th><th>熱量</th><th>蛋白</th><th>脂肪</th></tr></thead>
+    <tbody>
+      <tr><td>主 愛密斯鮮雞</td><td>21.4</td><td>27.5</td><td>4.02</td><td>1.58</td></tr>
+      <tr><td>副A 鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td><td>0.36</td></tr>
+      <tr><td>副B 蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td><td>0.22</td></tr>
+      <tr><td>白飯</td><td>5</td><td>9.2</td><td>0.16</td><td>0.02</td></tr>
+      <tr><td>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td><td>0.17</td></tr>
+      <tr><td>地瓜(黃肉)</td><td>20</td><td>21.4</td><td>0.22</td><td>0.04</td></tr>
+      <tr><td>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td><td>0.06</td></tr>
+      <tr><td>雞油</td><td>1</td><td>8.9</td><td>0</td><td>1.00</td></tr>
+      <tr class="tot"><td>合計</td><td>107.4</td><td>143.6</td><td>7.44</td><td>3.45</td></tr>
+    </tbody>
+  </table>
+  <h4>副A 可換（10g，擇一）</h4>
+  <div class="swap">鯛魚片 · 雞清腿肉 · 鮭魚 · 全聯豬絞肉 · 精選牛絞肉</div>
+  <h4>副B 可換（5g，擇一）</h4>
+  <div class="swap">豬肺 · 牛肺</div>
+  <div class="note">🔸 不用副B：副A 加到 <b>15g</b>（總肉 36.4g）</div>
+</div>
+
+<!-- 12 愛密斯鮮鴨 -->
+<div class="card">
+  <h3>愛密斯鮮鴨</h3>
+  <div class="pack">一包 150g 分 7 天 = 每天主肉 21.4g · 主肉高脂（12.2%），不加雞油</div>
+  <table>
+    <thead><tr><th>食材</th><th>重量g</th><th>熱量</th><th>蛋白</th><th>脂肪</th></tr></thead>
+    <tbody>
+      <tr><td>主 愛密斯鮮鴨</td><td>21.4</td><td>36.4</td><td>3.70</td><td>2.61</td></tr>
+      <tr><td>副A 鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td><td>0.36</td></tr>
+      <tr><td>副B 蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td><td>0.22</td></tr>
+      <tr><td>白飯</td><td>5</td><td>9.2</td><td>0.16</td><td>0.02</td></tr>
+      <tr><td>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td><td>0.17</td></tr>
+      <tr><td>地瓜(黃肉)</td><td>20</td><td>21.4</td><td>0.22</td><td>0.04</td></tr>
+      <tr><td>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td><td>0.06</td></tr>
+      <tr><td>雞油</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+      <tr class="tot"><td>合計</td><td>106.4</td><td>143.6</td><td>7.12</td><td>3.48</td></tr>
+    </tbody>
+  </table>
+  <h4>副A 可換（10g，擇一）</h4>
+  <div class="swap">鯛魚片 · 雞清腿肉 · 鮭魚 · 全聯豬絞肉 · 精選牛絞肉</div>
+  <h4>副B 可換（5g，擇一）</h4>
+  <div class="swap">豬肺 · 牛肺 · 豬心 · 鴨心 · 帆立貝 · 雞心 · 火雞胗</div>
+  <div class="note">🔸 不用副B：副A 加到 <b>16g</b>（總肉 37.4g）</div>
+</div>
+
+<!-- 13 愛密斯鮮豚 -->
+<div class="card">
+  <h3>愛密斯鮮豚</h3>
+  <div class="pack">一包 150g 分 7 天 = 每天主肉 21.4g · 主肉蛋白高（19%）</div>
+  <table>
+    <thead><tr><th>食材</th><th>重量g</th><th>熱量</th><th>蛋白</th><th>脂肪</th></tr></thead>
+    <tbody>
+      <tr><td>主 愛密斯鮮豚</td><td>21.4</td><td>28.6</td><td>4.07</td><td>1.63</td></tr>
+      <tr><td>副A 鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td><td>0.36</td></tr>
+      <tr><td>副B 蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td><td>0.22</td></tr>
+      <tr><td>白飯</td><td>5</td><td>9.2</td><td>0.16</td><td>0.02</td></tr>
+      <tr><td>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td><td>0.17</td></tr>
+      <tr><td>地瓜(黃肉)</td><td>20</td><td>21.4</td><td>0.22</td><td>0.04</td></tr>
+      <tr><td>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td><td>0.06</td></tr>
+      <tr><td>雞油</td><td>1</td><td>8.9</td><td>0</td><td>1.00</td></tr>
+      <tr class="tot"><td>合計</td><td>107.4</td><td>144.7</td><td>7.49</td><td>3.50</td></tr>
+    </tbody>
+  </table>
+  <h4>副A 可換（10g，擇一）</h4>
+  <div class="swap">鯛魚片 · 雞清腿肉 · 鮭魚 · 全聯豬絞肉 · 精選牛絞肉</div>
+  <h4>副B 可換（5g，擇一）</h4>
+  <div class="swap">豬肺 · 牛肺</div>
+  <div class="note">🔸 不用副B：副A 加到 <b>14g</b>（總肉 35.4g）</div>
+</div>
+
+<!-- 14 愛密斯鮮鹿 -->
+<div class="card">
+  <h3>愛密斯鮮鹿</h3>
+  <div class="pack">一包 150g 分 7 天 = 每天主肉 21.4g · 主肉高脂（11.8%），不加雞油</div>
+  <table>
+    <thead><tr><th>食材</th><th>重量g</th><th>熱量</th><th>蛋白</th><th>脂肪</th></tr></thead>
+    <tbody>
+      <tr><td>主 愛密斯鮮鹿</td><td>21.4</td><td>35.3</td><td>3.60</td><td>2.53</td></tr>
+      <tr><td>副A 鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td><td>0.36</td></tr>
+      <tr><td>副B 蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td><td>0.22</td></tr>
+      <tr><td>白飯</td><td>5</td><td>9.2</td><td>0.16</td><td>0.02</td></tr>
+      <tr><td>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td><td>0.17</td></tr>
+      <tr><td>地瓜(黃肉)</td><td>20</td><td>21.4</td><td>0.22</td><td>0.04</td></tr>
+      <tr><td>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td><td>0.06</td></tr>
+      <tr><td>雞油</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+      <tr class="tot"><td>合計</td><td>106.4</td><td>142.5</td><td>7.02</td><td>3.40</td></tr>
+    </tbody>
+  </table>
+  <h4>副A 可換（10g，擇一）</h4>
+  <div class="swap">鯛魚片 · 雞胸肉 · 雞清腿肉 · 鮭魚 · 全聯豬絞肉 · 精選牛絞肉</div>
+  <h4>副B 可換（5g，擇一）</h4>
+  <div class="swap">豬肺 · 牛肺 · 豬心 · 鴨心 · 帆立貝 · 雞心 · 火雞胗 · 香檳心 · 炙燒二節翅 · 綠唇貝</div>
+  <div class="note">🔸 不用副B：副A 加到 <b>17g</b>（總肉 38.4g）</div>
+</div>
+
+<!-- 15 愛密斯鮮羊 -->
+<div class="card">
+  <h3>愛密斯鮮羊</h3>
+  <div class="pack">一包 150g 分 7 天 = 每天主肉 21.4g · 主肉高脂（10.6%），不加雞油</div>
+  <table>
+    <thead><tr><th>食材</th><th>重量g</th><th>熱量</th><th>蛋白</th><th>脂肪</th></tr></thead>
+    <tbody>
+      <tr><td>主 愛密斯鮮羊</td><td>21.4</td><td>33.4</td><td>3.90</td><td>2.27</td></tr>
+      <tr><td>副A 鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td><td>0.36</td></tr>
+      <tr><td>副B 蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td><td>0.22</td></tr>
+      <tr><td>白飯</td><td>5</td><td>9.2</td><td>0.16</td><td>0.02</td></tr>
+      <tr><td>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td><td>0.17</td></tr>
+      <tr><td>地瓜(黃肉)</td><td>20</td><td>21.4</td><td>0.22</td><td>0.04</td></tr>
+      <tr><td>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td><td>0.06</td></tr>
+      <tr><td>雞油</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+      <tr class="tot"><td>合計</td><td>106.4</td><td>140.6</td><td>7.32</td><td>3.14</td></tr>
+    </tbody>
+  </table>
+  <h4>副A 可換（10g，擇一）</h4>
+  <div class="swap">鯛魚片 · 雞清腿肉 · 鮭魚 · 全聯豬絞肉 · 精選牛絞肉</div>
+  <h4>副B 可換（5g，擇一）</h4>
+  <div class="swap">豬肺 · 牛肺 · 豬心 · 鴨心</div>
+  <div class="note">🔸 不用副B：副A 加到 <b>15g</b>（總肉 36.4g）</div>
+</div>
+
+<!-- 16 愛密斯鮮牛 -->
+<div class="card">
+  <h3>愛密斯鮮牛</h3>
+  <div class="pack">一包 150g 分 <b>10 天</b> = 每天主肉 15g（蛋白密度最高 19.5%）· 主肉低脂 4.2%</div>
+  <table>
+    <thead><tr><th>食材</th><th>重量g</th><th>熱量</th><th>蛋白</th><th>脂肪</th></tr></thead>
+    <tbody>
+      <tr><td>主 愛密斯鮮牛</td><td>15</td><td>17.5</td><td>2.93</td><td>0.63</td></tr>
+      <tr><td>副A 雞清腿肉</td><td>15</td><td>21.5</td><td>2.78</td><td>1.07</td></tr>
+      <tr><td>副B 蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td><td>0.22</td></tr>
+      <tr><td>白飯</td><td>5</td><td>9.2</td><td>0.16</td><td>0.02</td></tr>
+      <tr><td>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td><td>0.17</td></tr>
+      <tr><td>地瓜(黃肉)</td><td>20</td><td>21.4</td><td>0.22</td><td>0.04</td></tr>
+      <tr><td>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td><td>0.06</td></tr>
+      <tr><td>雞油</td><td>1</td><td>8.9</td><td>0</td><td>1.00</td></tr>
+      <tr class="tot"><td>合計</td><td>106</td><td>144.1</td><td>7.31</td><td>3.21</td></tr>
+    </tbody>
+  </table>
+  <h4>副A 可換（15g，擇一）</h4>
+  <div class="swap">鯛魚片 · 雞清腿肉 · 鮭魚 · 全聯豬絞肉 · 精選牛絞肉</div>
+  <h4>副B 可換（5g，擇一）</h4>
+  <div class="swap">豬肺 · 牛肺 · 豬心 · 鴨心</div>
+  <div class="note">🔸 不用副B：副A 加到 <b>20g</b>（總肉 35g）</div>
+</div>
+
+<!-- 17 愛密斯鵪鶉 -->
+<div class="card">
+  <h3>愛密斯鵪鶉</h3>
+  <div class="pack">一包 150g 分 7 天 = 每天主肉 21.4g · 主肉中高脂（9.7%），雞油減半</div>
+  <table>
+    <thead><tr><th>食材</th><th>重量g</th><th>熱量</th><th>蛋白</th><th>脂肪</th></tr></thead>
+    <tbody>
+      <tr><td>主 愛密斯鵪鶉</td><td>21.4</td><td>30.6</td><td>3.64</td><td>2.08</td></tr>
+      <tr><td>副A 鯛魚片</td><td>10</td><td>11.0</td><td>1.82</td><td>0.36</td></tr>
+      <tr><td>副B 蒸鮮嫩-豬肺</td><td>5</td><td>4.2</td><td>0.67</td><td>0.22</td></tr>
+      <tr><td>白飯</td><td>5</td><td>9.2</td><td>0.16</td><td>0.02</td></tr>
+      <tr><td>真粒米 1/50</td><td>15</td><td>51.8</td><td>0.02</td><td>0.17</td></tr>
+      <tr><td>地瓜(黃肉)</td><td>20</td><td>21.4</td><td>0.22</td><td>0.04</td></tr>
+      <tr><td>蔬菜磚 x2</td><td>30</td><td>9.6</td><td>0.53</td><td>0.06</td></tr>
+      <tr><td>雞油</td><td>0.5</td><td>4.5</td><td>0</td><td>0.50</td></tr>
+      <tr class="tot"><td>合計</td><td>106.9</td><td>142.3</td><td>7.06</td><td>3.45</td></tr>
+    </tbody>
+  </table>
+  <h4>副A 可換（10g，擇一）</h4>
+  <div class="swap">鯛魚片 · 雞胸肉 · 雞清腿肉 · 鮭魚 · 全聯豬絞肉 · 精選牛絞肉</div>
+  <h4>副B 可換（5g，擇一）</h4>
+  <div class="swap">豬肺 · 牛肺 · 豬心 · 鴨心 · 帆立貝 · 雞心 · 火雞胗 · 香檳心 · 炙燒二節翅</div>
+  <div class="note">🔸 不用副B：副A 加到 <b>17g</b>（總肉 38.4g）</div>
+</div>
+
+</div>
+
+<script>
+// 自動在每張卡加「不用副A：重味副B（豬心/鴨心）可放到多少」
+(function(){
+  document.querySelectorAll('.card').forEach(function(card){
+    var rows = card.querySelectorAll('tbody tr');
+    if(!rows.length) return;
+    var mc = rows[0].querySelectorAll('td');          // 主肉列
+    if(mc.length < 5) return;
+    var mainW = parseFloat(mc[1].textContent);
+    var mainP = parseFloat(mc[3].textContent);
+    var mainF = parseFloat(mc[4].textContent);
+    var oilF = 0;
+    rows.forEach(function(r){
+      var c = r.querySelectorAll('td');
+      if(c.length>=5 && c[0].textContent.indexOf('雞油')>-1) oilF = parseFloat(c[4].textContent)||0;
+    });
+    var baseP = 0.93, baseF = 0.29;                   // 白飯5+真粒米15+地瓜黃肉20+蔬菜磚
+    var pAv = 7.7 - mainP - baseP;
+    var fAv = 5 - mainF - baseF - oilF;
+    var g = Math.floor(Math.min(pAv/0.19, fAv/0.109)); // 以豬心(19%P/10.9%F)估
+    if(g > 20) g = 20;
+    var total = (mainW + g).toFixed(1);
+    var note = document.createElement('div');
+    note.className = 'note subb';
+    note.innerHTML = '🍖 不用副A（食慾差用重味肉）：豬心/鴨心 放到 <b>'+g+'g</b>（總肉 '+total+'g）；炙燒骰子牛/鴨胸/雞心/香檳心更香，放 8-10g';
+    card.appendChild(note);
+  });
+})();
+</script>
+
+</body>
+</html>
